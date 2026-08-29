@@ -1,0 +1,15 @@
+{
+  "name": "Turnout",
+  "version": "1.0.0",
+  "description": "A terminal and menu bar based endpoint for LLMs that routes to whatever model and provider you choose",
+  "license": "MIT No AI Derivative",
+  "author": "28Pins",
+  "type": "commonjs",
+  "main": "Turnout.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
